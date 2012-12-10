@@ -1,7 +1,7 @@
 Release notes:
 
 New features:
-* new activation mechanism with static factories (see: [readme](https://github.com/Cognifide/Slice#usage)
+* new activation mechanism with static factories (see: [readme](https://github.com/Cognifide/Slice#usage))
 * new validation API (incl. Validatable and Validator interfaces)
 * handling blank values
 
